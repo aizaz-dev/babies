@@ -1,36 +1,52 @@
-This is a [Next.js](https://nextjs.org/) project bootstrapped with [`create-next-app`](https://github.com/vercel/next.js/tree/canary/packages/create-next-app).
+# Photography Studio Website (Next.js)
 
-## Getting Started
+A portfolio and booking website for a newborn, maternity and family photography studio. It shows the studio's work in rich galleries and gives each photography service its own page, so parents can find the session they want and get in touch.
 
-First, run the development server:
+**Live demo:** [babies-zeta.vercel.app](https://babies-zeta.vercel.app)
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+## Features
+
+- Portfolio galleries for newborn, maternity, family, cake smash and engagement sessions
+- A page for each service: newborn, maternity, 6-month and 1-year milestones, cake smash, family, beach, Christmas, Easter, pet and engagement photography
+- Pricing (investment) page and FAQ
+- About and contact pages
+- Image sliders, carousels, masonry grids and lightbox viewing
+- Responsive design tuned for large, image-heavy pages
+
+## Tech stack
+
+| Area | Tools |
+| --- | --- |
+| Framework | Next.js 14 (App Router), React |
+| Styling | Sass, Tailwind CSS |
+| Galleries | Swiper, React Slick, React Image Gallery, React Masonry CSS, React Modal |
+| Hosting | Vercel |
+
+## Project structure
+
+```
+src/app/
+├── home/                  # landing sections
+├── portfolio/             # galleries by session type
+├── services/              # one route per photography service
+├── newborns-portraits/
+├── investment/            # pricing
+├── about/
+├── contact/
+└── components/            # sliders, header, footer, FAQ, service sections
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Getting started
 
-You can start editing the page by modifying `app/page.js`. The page auto-updates as you edit the file.
+```bash
+git clone https://github.com/aizaz-dev/babies.git
+cd babies
+npm install
+npm run dev
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/basic-features/font-optimization) to automatically optimize and load Inter, a custom Google Font.
+Open http://localhost:3000.
 
-## Learn More
+## Author
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js/) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/deployment) for more details.
+Built by [Azaz Khan](https://github.com/aizaz-dev) at [Athena Sols](https://athenasols.com).
